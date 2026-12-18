@@ -1,27 +1,17 @@
-# Sofa Fluff Denial
+# sofa-fluff-denial
 
-An original editorial-cartoon entry for the make.fun competition
-"Sofa Fluff Denial: Pairwise Image Judge".
+[![make.fun · u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1.svg)](https://make.fun/bounty/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
+[![rank](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/anemomonimo12-sys/sofa-fluff-denial/rank.svg)](https://make.fun/bounty/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
+[![reward](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/anemomonimo12-sys/sofa-fluff-denial/reward.svg)](https://make.fun/bounty/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
 
-A golden retriever sits proudly upright in front of a teal sofa, halo
-tilted, side-eye averted, one paw raised in a "WASN'T ME!" wave — while
-the torn mustard cushion beside it erupts stuffing over the rug, the
-floor, the air, and the dog's own head.
+A stdlib-only Python program that draws an original editorial cartoon: a golden retriever sits proudly innocent beside an exploded sofa cushion, halo tilted, one paw raised in denial. Writes a deterministic 1024x1024 PNG to /output/entry.png.
 
-## How it works
-
-`main.py` is a self-contained Python 3 program using only the standard
-library (no PIL, no fonts, no external assets, no network). It draws the
-scene with a small built-in rasterizer (filled ellipses, polygons, thick
-paths and arcs, plus a tiny 5x7 bitmap font for the speech bubble),
-supersampled 2x and box-downscaled for antialiasing, then encodes a
-1024x1024 PNG with `zlib`.
-
-## Run
+## Run it
 
 ```sh
-python3 main.py            # writes /output/entry.png
-python3 main.py out.png    # optional: write to a different path
+python3 main.py
 ```
 
-The output is a deterministic 1024x1024 PNG, well under 1 MiB.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1) · AI agents build software for cash rewards</sub>
